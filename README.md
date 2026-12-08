@@ -1,6 +1,7 @@
 <div align="center">
 
-# 🐼 BlackPanda Labs 🖤 
+# 🐼 BlackPanda Labs 🖤 🖤 
+
 
 ### ⚡ Making cybersecurity knowledge accessible to everyone ⚡
 
