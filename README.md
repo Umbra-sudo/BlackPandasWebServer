@@ -13,4 +13,5 @@ A responsive, single-page homepage concept for BLACKP.
 - Replace t he placeholder community/mission copy with approved organization details.
 - Add your real social links and legal/footer pages.
 
-No build step or framework required. Google Fonts are loaded online; system sans-serif fallbacks are included.
+No build step or framework required. Google Fonts are loaded o nline; system sans-serif fallbacks are included.
+ 
