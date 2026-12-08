@@ -5,9 +5,6 @@
 
 ### ⚡ Making cybersecurity knowledge accessible to everyone ⚡
 
-🌐 The official website of [**BlackPandaLabs.in**](https://blackpandalabs.in)
-🇮🇳 A Section 8 non-profit from India
-
 📚 Free learning &nbsp;•&nbsp; 🎓 Bootcamps &nbsp;•&nbsp; 🚩 CTFs &nbsp;•&nbsp; 🤝 Community
 
 ![Non-profit](https://img.shields.io/badge/Section_8-Non--profit-c8f560?style=for-the-badge&labelColor=0b0b0c)
