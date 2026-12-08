@@ -10,7 +10,7 @@ A responsive, single-page homepage concept for BLACKP.
 ## Before publishing
 - Replace the Discord destination (`https://discord.com/`) with BLACKP's real invite URL.
 - Connect Academy, CTF, and community links to the real pages.
-- Replace the placeholder community/mission copy with approved organization details.
+- Replace t he placeholder community/mission copy with approved organization details.
 - Add your real social links and legal/footer pages.
 
 No build step or framework required. Google Fonts are loaded online; system sans-serif fallbacks are included.
